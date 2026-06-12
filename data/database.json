@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "name": "Alex",
+        "email": "alex@gmail.com",
+        "projects": [
+            {
+                "id": 1,
+                "title": "CLI Tool",
+                "description": "Python Assignment",
+                "due_date": "2026-07-01",
+                "tasks": []
+            }
+        ]
+    },
+    {
+        "id": 1,
+        "name": "Frank",
+        "email": "frank@gmail.com",
+        "projects": []
+    }
+]
